@@ -1,20 +1,36 @@
 # ARP Angular
 
-Angular client library for the Alxarafe Resource Platform (ARP).
+[Español](README_es.md)
 
-Provides reusable integration with ARP contracts and backends, using `@alxarafe/ui-runtime` for declarative CRUD interfaces.
+ARP Angular is the planned Angular client integration library for the Alxarafe Resource Platform (ARP). Its purpose is to connect contract-defined business resources and operations to reusable declarative interfaces, without requiring each consumer application to implement the same integration independently.
 
-**Status:** Initial development. Not yet released.
+## Project status
 
-## Architecture
+This repository is at the initial design stage. It contains documentation, not an executable library. The planned npm package is `@alxarafe/arp-angular`; no package, stable API, installation procedure or runnable example is available yet.
 
-- **ARP Contract:** Defines the platform's technology-independent contracts.
-- **ARP Angular:** Interprets ARP resources and orchestrates client operations.
-- **Angular UI Runtime (AUR):** Provides reusable visual components, forms, grids and editing capabilities.
-- **Consumer applications:** Integrate ARP Angular and implement their own application-specific behavior.
+## Place in the ecosystem
 
-## Package
+- [ARP Contract](https://github.com/alxarafe/arp-contract) defines technology-independent resource and operation semantics.
+- ARP Angular is intended to interpret those contracts and coordinate client operations against compatible backends.
+- [Angular UI Runtime (AUR)](https://github.com/alxarafe/angular-ui-runtime) provides the independent declarative presentation infrastructure, including forms, grids and editing capabilities. ARP Angular is intended to consume it rather than duplicate it.
+- Consumer applications own application-specific workflows and behavior. Backends remain responsible for authoritative authorization and server-side business operations.
 
-Planned npm package: `@alxarafe/arp-angular`.
+AUR does not require ARP. ARP Angular is not itself an ERP application or a backend runtime. These boundaries describe the intended design, not implemented functionality.
 
-No stable public API or published package is available yet.
+## Getting started
+
+For now, Git is sufficient to obtain and inspect the documentation:
+
+```bash
+git clone https://github.com/alxarafe/arp-angular.git
+cd arp-angular
+```
+
+Angular and AUR versions, contract revisions, build tooling and executable examples will be established during technical foundation work.
+
+## Documentation
+
+- [Documentation index](docs/README.md)
+- [Repository instructions](AGENTS.md)
+
+License: [Apache 2.0](LICENSE).
