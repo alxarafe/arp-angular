@@ -1,0 +1,16 @@
+# IDEs and editors
+.openidea/
+.idea/
+.vscode/
+.vs/
+*.iml
+*.suo
+*.user
+*.code-workspace
+.project
+.classpath
+.settings/
+
+# Operating system files
+.DS_Store
+Thumbs.db
