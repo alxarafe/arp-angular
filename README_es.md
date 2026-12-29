@@ -2,20 +2,20 @@
 
 [English](README.md)
 
-ARP Angular es la futura biblioteca de integración cliente con Angular de Alxarafe Resource Platform (ARP). Su propósito es conectar recursos y operaciones empresariales definidos mediante contratos con interfaces declarativas reutilizables, evitando que cada aplicación consumidora implemente por separado la misma integración.
+ARP Angular pretende ser una aplicación cliente de referencia de Alxarafe Resource Platform (ARP), desarrollada con Angular y utilizando Angular UI Runtime (AUR) para la presentación declarativa.
 
 ## Estado del proyecto
 
-El repositorio se encuentra en fase inicial de diseño. Contiene documentación, no una biblioteca ejecutable. El paquete npm previsto es `@alxarafe/arp-angular`; todavía no existe un paquete publicado, una API estable, un procedimiento de instalación ni un ejemplo ejecutable.
+El repositorio establece las bases arquitectónicas y documentales previas a la implementación. La opción preferente es una aplicación cliente ejecutable; todavía no existe una versión ejecutable publicada. La lógica cliente independiente del framework deberá mantenerse separada de Angular y AUR. Las primeras pruebas de integración determinarán si se justifica extraer una biblioteca TypeScript reutilizable, denominada provisionalmente `arp-client`.
 
 ## Papel en el ecosistema
 
 - [ARP Contract](https://github.com/alxarafe/arp-contract) define la semántica de recursos y operaciones independiente de la tecnología.
-- ARP Angular pretende interpretar esos contratos y coordinar operaciones cliente contra backends compatibles.
-- [Angular UI Runtime (AUR)](https://github.com/alxarafe/angular-ui-runtime) proporciona infraestructura independiente de presentación declarativa, incluidos formularios, grids y edición. ARP Angular pretende consumirla en lugar de duplicarla.
-- Las aplicaciones consumidoras son responsables de sus procesos y comportamiento específicos. Los backends conservan la responsabilidad sobre la autorización efectiva y las operaciones empresariales del servidor.
+- ARP Angular pretende consumir backends compatibles y adaptar los recursos soportados a AUR.
+- [Angular UI Runtime (AUR)](https://github.com/alxarafe/angular-ui-runtime) proporciona infraestructura independiente de presentación declarativa.
+- Un posible núcleo `arp-client` podría servir a clientes Angular, React o Vue sin depender de sus frameworks de presentación. Todavía no existe.
 
-AUR no requiere ARP. ARP Angular no es una aplicación ERP ni un motor backend. Estos límites describen el diseño previsto, no funcionalidades implementadas.
+Los backends conservan la autoridad sobre la autorización y las operaciones del servidor. AUR permanece independiente de ARP. Véase la [propuesta de distribución del cliente (English)](docs/architecture/adr/0001-angular-client-distribution.md).
 
 ## Primeros pasos
 

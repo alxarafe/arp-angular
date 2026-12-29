@@ -1,8 +1,8 @@
 # ARP Angular
 
-> Planned Angular client integration library for the Alxarafe Resource Platform. Documentation-only repository; no executable library, stable API or published npm package yet.
+> Planned Angular reference client application for the Alxarafe Resource Platform. Documentation-only repository; no executable client or stable API yet.
 
-ARP Angular is intended to interpret ARP contracts and coordinate client operations using AUR for declarative presentation. ARP Contract remains the semantic authority; AUR remains independent; backends enforce authorization and server-side operations. Do not infer implemented capabilities from the design baseline.
+ARP Angular is intended to interpret ARP contracts and coordinate client operations using AUR for declarative presentation. ARP Contract remains the semantic authority; AUR remains independent; backends enforce authorization and server-side operations. Keep framework-independent client logic separate from Angular and AUR. A possible `arp-client` package is deferred pending integration evidence. Do not infer implemented capabilities from the design baseline.
 
 ## Documentation
 
@@ -10,6 +10,7 @@ ARP Angular is intended to interpret ARP contracts and coordinate client operati
 - [Spanish introduction](README_es.md): Equivalent introduction in Spanish.
 - [Documentation index](docs/README.md): Navigation to current documentation.
 - [Architecture](docs/architecture/README.md): Intended responsibilities and deferred technical decisions.
+- [Client distribution ADR](docs/architecture/adr/0001-angular-client-distribution.md): Preferred direction and deferred package decision.
 - [Repository instructions](AGENTS.md): Mandatory repository and documentation rules.
 - [Contributing](CONTRIBUTING.md): Workflow and verification requirements.
 - [Changelog](CHANGELOG.md): Unreleased changes.

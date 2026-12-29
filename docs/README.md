@@ -9,6 +9,7 @@ ARP Angular is at the initial design stage. The following documents describe its
 - [Changelog](../CHANGELOG.md)
 - [AI documentation entry points](../llms.txt)
 - [Architecture and responsibility boundaries](architecture/README.md)
+- [Proposed client distribution decision](architecture/adr/0001-angular-client-distribution.md)
 - [Historical README](history/readme-before-documentation-governance.md)
 
-Public usage guides and verification evidence will be added as their respective scope is established. No executable library is currently available.
+Public usage guides and verification evidence will be added as their respective scope is established. No executable client is currently available.

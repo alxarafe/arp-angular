@@ -12,7 +12,8 @@
 
 ## Repository boundaries
 
-- Preserve the independence of ARP Contract and AUR. Do not duplicate AUR presentation capabilities in the integration library.
-- Keep application-specific behavior in consumer applications and authoritative authorization in backends.
+- Preserve the independence of ARP Contract and AUR. Do not duplicate AUR presentation capabilities in the client application.
+- Keep contract interpretation and backend communication independent of Angular and AUR. Keep presentation adaptation and application-specific behavior outside that core, and authoritative authorization in backends.
+- Treat the reference application as the preferred direction; extraction of a separate client package requires integration evidence and an explicit decision.
 - Do not introduce implementation, dependencies or version pins as part of documentation-only work.
 - Keep local IDE and editor configuration untracked. Preserve shared project configuration such as `.editorconfig` when introduced.
