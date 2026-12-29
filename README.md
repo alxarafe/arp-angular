@@ -33,5 +33,7 @@ Angular and AUR versions, contract revisions, build tooling and executable examp
 - [Documentation index](docs/README.md)
 - [Architecture and responsibility boundaries](docs/architecture/README.md)
 - [Repository instructions](AGENTS.md)
+- [Contributing](CONTRIBUTING.md)
+- [Changelog](CHANGELOG.md)
 
 License: [Apache 2.0](LICENSE).

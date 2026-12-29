@@ -33,5 +33,7 @@ Las versiones de Angular y AUR, las revisiones contractuales, las herramientas d
 - [Índice documental (English)](docs/README.md)
 - [Arquitectura y responsabilidades (English)](docs/architecture/README.md)
 - [Normas del repositorio (English)](AGENTS.md)
+- [Contribución (English)](CONTRIBUTING.md)
+- [Registro de cambios (English)](CHANGELOG.md)
 
 Licencia: [Apache 2.0](LICENSE).
